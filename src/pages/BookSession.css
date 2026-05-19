@@ -1,0 +1,95 @@
+.book-session {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 40px;
+  width: 100%;
+}
+
+.main-content h1 {
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.book-container {
+  display: flex;
+  gap: 40px;
+}
+
+.book-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.book-form select,
+.book-form input,
+.book-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.book-form textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.book-form button {
+  background: linear-gradient(135deg, #8b5cf6, #a855f7);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.book-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.book-form button:hover {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+}
+
+.booking-warning {
+  color: #fca5a5;
+  margin: 0 0 15px;
+}
+
+.summary-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.summary-card h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.summary-card p {
+  color: #e0e0e0;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+  .book-container {
+    flex-direction: column;
+  }
+}

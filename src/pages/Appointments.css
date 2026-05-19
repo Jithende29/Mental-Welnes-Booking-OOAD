@@ -1,0 +1,98 @@
+.appointments {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 40px;
+  width: 100%;
+}
+
+.main-content h1 {
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.appointment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.appointment-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.appointment-card p {
+  color: #e0e0e0;
+  margin-bottom: 10px;
+}
+
+.appointment-card h3,
+.admin-section h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.admin-section {
+  margin-bottom: 35px;
+}
+
+.doctor-row {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.appointment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.empty-state {
+  color: #e0e0e0;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.pending {
+  color: #fbbf24;
+}
+
+.status.completed {
+  color: #10b981;
+}
+
+.status.cancelled {
+  color: #ef4444;
+}
+
+.appointment-card button {
+  background: linear-gradient(135deg, #8b5cf6, #a855f7);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.appointment-card button:hover {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
